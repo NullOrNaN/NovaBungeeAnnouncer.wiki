@@ -1,9 +1,8 @@
 #Commands and Permissions:
 ### Commands
-/nbareload 
-  - Reloads the configuration
-/nbasend  <name of announcement> 
-  - Sends an announcement from the `nonannouncements` section (see below)
+/nbareload - Reloads the configuration
+
+/nbasend  <name of announcement> - Sends an announcement from the `nonannouncements` section (see below)
 ### Permissions
 nba.reload - Can Use /nbareload 
 nba.send   - Can use/nbasend
