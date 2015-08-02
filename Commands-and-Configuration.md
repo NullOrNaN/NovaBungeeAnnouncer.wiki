@@ -1,9 +1,12 @@
 #Commands and Permissions:
-Currently there is only one command and one permission - /nbareload and nba.reload:
 ### Commands
-/nbareload - Reloads the configuration
+/nbareload 
+  - Reloads the configuration
+/nbasend  <name of announcement> 
+  - Sends an announcement from the `nonannouncements` section (see below)
 ### Permissions
-nba.reload - Allows a player with this permission to use /nbareload
+nba.reload - Can Use /nbareload 
+nba.send   - Can use/nbasend
 #Configuration
 ## Basic Configuration
 ### Global Options
@@ -93,4 +96,41 @@ It's even possible to do multiple line JSON by using a JSON array:
 
         - message: '[{"text":"A simple json message","color":"gold"},{"text":"A simple json message","color":"gold"}]'
           type: multijson
+
+## Permission-based usage
+Each message group has a "permission" value. You can set this to whatever you like and only the players with that permission will be able to receive the messages. Permissions are currently calculated by a single client (Bukkit/Spigot) server. As such I would suggest using your lobby or hub for this. 
+
+**PLEASE NOTE:** Messages will be delayed if there are no players online in the server set for permissions and the permissions aren't cached. 
+
+### Setup 
+1. Drop the NovaBungeeAnnouncer.jar file into your server of choice that will be asked for permissions.
+2. In the config file, set the `permissionServer` to the name of the Spigot/Bukkit server that has the plugin installed.
+4. Add permissions to the message groups
+
+## NON-Announcements (Command Messages)
+You can send broadcasts on a command with (as well as automated) too! You can send these with `/nbasend <name>` example usage in this case for the demo one is `/nbasend demo`.
+
+### Basic example config section:
+
+    nonannouncements:
+      demo:
+        message: '{"text":"Run this message by typing /nbasend demo","color":"gold"}'
+        permission: ''
+        type: json
+      donor:
+        message: '{"text":"Please welcome our newest donor <<1>>!","color":"gold"}'
+        permission: yourperm.donor
+        type: json
+
+### Sending non-announcements with arguments
+You can use arguments in the commands like `/nbasend donor Fayettemat` to send the above `donor:` message with the message of `Please welcome our newest donor Fayettemat!`.
+To do so you would need to use `/nbasend donor Fayettemat`. Here's a break down of how it looks.
+
+        message: '{"text":"Please welcome our newest donor <<1>>!","color":"gold"}'
+
+But how does that work? It takes anything between `<<` and  `>>` as the argument number in the above example we only have one argument so it's `<<1>>`, but what if we have two? 
+
+        message: '{"text":"<<1>> Please welcome our newest donor <<2>>!","color":"gold"}'
+
+You could use the following command to send the message then `/nbasend donor DONORS: Fayettemat` and it would show up as `DONORS: Please welcome our newest donor Fayettemat!`.
 
