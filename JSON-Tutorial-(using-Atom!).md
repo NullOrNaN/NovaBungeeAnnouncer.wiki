@@ -17,8 +17,8 @@ As the json is a fairly "complex" way to format things I would like to go over s
 ### Third Party
 * [pretty-json](https://github.com/federomero/pretty-json) Makes it easier to read the JSON and then convert it to "minified" version to use with NovaBungeeAnnouncer
 * [linter](https://github.com/atom-community/linter) Base Package to for syntax validation
-* [Linter jsonlint] (https://github.com/AtomLinter/linter-jsonlint) JSON syntax validation
-
+* [Linter jsonlint](https://github.com/AtomLinter/linter-jsonlint) JSON syntax validation
+* [Linter JS-YAML](https://github.com/AtomLinter/linter-js-yaml) YAML syntax validation
 ## Getting Started
 **NOTE: Example Files Are Files From An Actual Server**
 
