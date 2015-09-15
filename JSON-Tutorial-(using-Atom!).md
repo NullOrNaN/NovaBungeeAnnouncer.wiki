@@ -19,15 +19,15 @@ As the json is a fairly "complex" way to format things I would like to go over s
 * [linter](https://github.com/atom-community/linter) Base Package to for syntax validation
 * [Linter jsonlint](https://github.com/AtomLinter/linter-jsonlint) JSON syntax validation
 * [Linter JS-YAML](https://github.com/AtomLinter/linter-js-yaml) YAML syntax validation
-## Getting Started
-**NOTE: Example Files Are Files From An Actual Server**
 
+## Getting Started
 ### Suggested Folder Structure
-    **Project Folder**
+    Project Folder
       json/
         web.json
       NovaBungeeAnnouncer.yml      
 ### Example Files
+**NOTE: Example Files Are Files From An Actual Server**
 * [social.json](http://pastebin.com/CgQdSHTm)
 * [NovaBungeeAnnouncer.yml](http://pastebin.com/9vBfmqLW)
 
