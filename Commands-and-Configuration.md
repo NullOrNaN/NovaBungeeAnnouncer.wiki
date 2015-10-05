@@ -4,7 +4,8 @@
 
 /nbasend  <name of announcement> - Sends an announcement from the `nonannouncements` section (see below)
 ### Permissions
-nba.reload - Can Use /nbareload 
+nba.reload - Can Use /nbareload
+
 nba.send   - Can use/nbasend
 #Configuration
 ## Basic Configuration
