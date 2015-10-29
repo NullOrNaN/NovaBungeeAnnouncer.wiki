@@ -3,6 +3,8 @@
 /nbareload - Reloads the configuration
 
 /nbasend  <name of announcement> - Sends an announcement from the `nonannouncements` section (see below)
+
+nbaversion - Checks to see if you're up to date with the stable releases **currently BungeeCord console only**
 ### Permissions
 nba.reload - Can Use /nbareload
 
